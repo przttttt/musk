@@ -4,12 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "musk"
-version = "0.2.0"
-description = "Redact sensitive log data."
+version = "0.3.0"
+description = "Redact sensitive log data before sharing."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/przttttt/musk"
 
 [project.scripts]
 musk = "musk.cli:main"
